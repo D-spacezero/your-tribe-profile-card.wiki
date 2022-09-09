@@ -11,12 +11,13 @@ Wat wil ik op de kaart? Welke dingen over mezelf wil ik kwijt? Ik noemde er een 
 
 
 ![dag1-intro](https://user-images.githubusercontent.com/112856412/189344694-18168b44-c27d-4dcc-9e11-9d06c0b8a9f2.jpg)
-![dag1-1](https://user-images.githubusercontent.com/112856412/189344712-c62945fd-6fd0-4411-bd3f-9754b8122309.jpg)
-
 
 SCHETSEN
 
 Zoals we vanaf nu altijd zullen doen begon ik met het maken van een schets. Een voorbeeld waarna ik mijn code kan uitschrijven. Dag 1 dus ik niet te gek. We hebben niet lang de tijd.
+
+![dag1-1](https://user-images.githubusercontent.com/112856412/189344712-c62945fd-6fd0-4411-bd3f-9754b8122309.jpg)
+
 
 BOUWEN
 
