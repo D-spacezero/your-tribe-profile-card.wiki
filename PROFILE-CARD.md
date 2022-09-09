@@ -8,10 +8,10 @@ Hier koos ik dan ook voor!
 VISITE KAART INFO
 
 Wat wil ik op de kaart? Welke dingen over mezelf wil ik kwijt? Ik noemde er een zootje op en later koos ik hieruit welke ik toe wou passen
-[Adobe Scan 9 Sep 2
-[Adobe Scan 9 Sep 2022 (1).pdf](https://github.com/D-spacezero/your-tribe-profile-card/files/9535146/Adobe.Scan.9.Sep.2022.1.pdf)
-022.pdf](https://github.com/D-spacezero/your-tribe-profile-card/files/9535143/Adobe.Scan.9.Sep.2022.pdf)
 
+
+![dag1-intro](https://user-images.githubusercontent.com/112856412/189344694-18168b44-c27d-4dcc-9e11-9d06c0b8a9f2.jpg)
+![dag1-1](https://user-images.githubusercontent.com/112856412/189344712-c62945fd-6fd0-4411-bd3f-9754b8122309.jpg)
 
 
 SCHETSEN
