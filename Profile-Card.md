@@ -5,6 +5,7 @@ Zin in een grotere uitdagen? Of wil je lekker experimenteren? Dan staat het ons 
 Hier koos ik dan ook voor! 
 
 👾 VISITE KAART INFO 👾
+
 Wat wil ik op de kaart? Welke dingen over mezelf wil ik kwijt? Ik noemde er een zootje op en later koos ik hieruit welke ik toe wou passen
 
 
